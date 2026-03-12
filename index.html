@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Studio Elevare - Soluções Digitais Profissionais</title>
+  <meta name="description" content="Landing page profissional para apresentação de serviços digitais, desenvolvimento de sites e soluções web modernas com foco em resultados." />
+  <meta name="keywords" content="landing page, site profissional, desenvolvimento web, portfólio, frontend, design moderno" />
+  <meta name="author" content="Studio Elevare" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons (Font Awesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5581999999999?text=Olá,%20tenho%20interesse%20em%20um%20site%20profissional."
+     class="floating-whatsapp"
+     target="_blank"
+     aria-label="Falar no WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Botão voltar ao topo -->
+  <button class="back-to-top" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Header -->
+  <header class="header" id="topo">
+    <div class="container header__container">
+      <a href="#hero" class="logo" aria-label="Studio Elevare - Início">
+        <span class="logo__mark"></span>
+        <span class="logo__text">
+          <strong>Studio</strong> Elevare
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Menu principal">
+        <button class="nav__toggle" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__list">
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#diferenciais" class="nav__link">Diferenciais</a></li>
+          <li><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+          <li><a href="#projetos" class="nav__link">Projetos</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://wa.me/5581999999999?text=Olá,%20tenho%20interesse%20em%20um%20site%20profissional."
+         class="btn btn--outline header__cta"
+         target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        Falar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Estúdio especializado em presença digital</p>
+          <h1 class="hero__title">
+            Sites que elevam <span>seu negócio</span> ao próximo nível.
+          </h1>
+          <p class="hero__subtitle">
+            Desenvolvemos landing pages e sites profissionais focados em conversão,
+            performance e credibilidade — perfeitos para seu portfólio ou empresa.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#contato" class="btn btn--primary">
+              Solicitar proposta
+            </a>
+            <a href="#projetos" class="btn btn--ghost">
+              Ver projetos em destaque
+            </a>
+          </div>
+
+          <ul class="hero__benefits" aria-label="Benefícios principais">
+            <li>
+              <i class="fas fa-check-circle"></i>
+              Layout premium e responsivo
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              Otimização para conversão
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              Implementação rápida e profissional
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero-card hero-card--primary">
+            <span class="hero-card__label">Experiência Premium</span>
+            <h2>Design moderno, código limpo.</h2>
+            <p>
+              Soluções sob medida em HTML, CSS e JavaScript, com foco em detalhes,
+              microinterações e performance.
+            </p>
+          </div>
+          <div class="hero-card hero-card--secondary">
+            <div class="hero-card__stat">
+              <span class="hero-card__number">+50</span>
+              <span class="hero-card__text">componentes<br />reutilizáveis</span>
+            </div>
+            <div class="hero-card__stat">
+              <span class="hero-card__number">100%</span>
+              <span class="hero-card__text">responsivo<br />mobile-first</span>
+            </div>
+          </div>
+          <div class="hero__image-placeholder">
+            <div class="hero__gradient"></div>
+            <span>Preview do seu próximo site profissional</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="section section--light" id="sobre">
+      <div class="container section__header section__header--center">
+        <h2>Sobre o Studio Elevare</h2>
+        <p>
+          Uma frente especializada em transformar ideias em experiências digitais
+          profissionais, com foco em performance, clareza e impacto visual.
+        </p>
+      </div>
+
+      <div class="container about">
+        <div class="about__text">
+          <p>
+            Combinamos <strong>design estratégico</strong> e
+            <strong>desenvolvimento front-end</strong> moderno para criar landing pages
+            e sites institucionais que comunicam valor em poucos segundos.
+          </p>
+          <p>
+            Cada projeto é pensado de forma personalizada, com atenção extrema a
+            espaçamento, tipografia, hierarquia visual e microinterações. O resultado
+            é uma presença online com aparência de grande marca — mesmo para negócios em crescimento.
+          </p>
+          <ul class="about__list">
+            <li><i class="fas fa-layer-group"></i>Foco em experiência mobile-first</li>
+            <li><i class="fas fa-bolt"></i>Carregamento rápido e código semântico</li>
+            <li><i class="fas fa-mouse-pointer"></i>CTAs claros e persuasivos</li>
+          </ul>
+        </div>
+        <div class="about__badge">
+          <div class="about__badge-inner">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>UX</span>
+          </div>
+          <p>Stack moderna, focada em entregas sólidas e escaláveis.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="section" id="servicos">
+      <div class="container section__header">
+        <div>
+          <h2>Serviços</h2>
+          <p>Pacotes pensados para diferentes momentos do seu negócio.</p>
+        </div>
+      </div>
+
+      <div class="container services">
+        <article class="card service-card">
+          <div class="service-card__icon">
+            <i class="fas fa-bullseye"></i>
+          </div>
+          <h3>Landing Pages de Alta Conversão</h3>
+          <p>
+            Páginas únicas e estratégicas para campanhas, lançamentos e captação de leads,
+            com foco em copy clara e CTAs bem posicionados.
+          </p>
+        </article>
+
+        <article class="card service-card">
+          <div class="service-card__icon">
+            <i class="fas fa-desktop"></i>
+          </div>
+          <h3>Sites Institucionais Profissionais</h3>
+          <p>
+            Estrutura completa para apresentar sua marca, serviços, portfólio e contato
+            com aparência sofisticada e confiável.
+          </p>
+        </article>
+
+        <article class="card service-card">
+          <div class="service-card__icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Otimização Mobile & UX</h3>
+          <p>
+            Ajustes finos de experiência, performance, navegação e responsividade para
+            que seu site funcione perfeitamente em qualquer tela.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="section section--light" id="diferenciais">
+      <div class="container section__header section__header--center">
+        <h2>Diferenciais que geram confiança</h2>
+        <p>Mais do que estética: foco em clareza, estratégia e resultados reais.</p>
+      </div>
+
+      <div class="container features">
+        <article class="feature">
+          <div class="feature__icon"><i class="fas fa-user-check"></i></div>
+          <h3>Postura de parceiro</h3>
+          <p>Atuação consultiva, ajudando a traduzir sua proposta de valor para o digital.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon"><i class="fas fa-eye"></i></div>
+          <h3>Detalhismo visual</h3>
+          <p>Tipografia, espaçamento e hierarquia pensados para transmitir profissionalismo.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon"><i class="fas fa-code"></i></div>
+          <h3>Código escalável</h3>
+          <p>HTML semântico, CSS organizado e JavaScript enxuto, fácil de manter e evoluir.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon"><i class="fas fa-stopwatch"></i></div>
+          <h3>Entrega ágil</h3>
+          <p>Fluxo bem definido, do briefing à publicação, sem perder qualidade.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Confiabilidade</h3>
+          <p>Boas práticas de desenvolvimento e foco em estabilidade e segurança básica.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section" id="depoimentos">
+      <div class="container section__header section__header--center">
+        <h2>Depoimentos</h2>
+        <p>Experiências de quem já confiou em um trabalho profissional.</p>
+      </div>
+
+      <div class="container testimonials">
+        <article class="card testimonial">
+          <p class="testimonial__text">
+            “O novo site trouxe uma imagem muito mais profissional para a nossa marca.
+            A estrutura é clara, rápida e já sentimos aumento nos contatos.”
+          </p>
+          <div class="testimonial__footer">
+            <div>
+              <h3>Mariana Souza</h3>
+              <span>Restaurante Urbano</span>
+            </div>
+            <div class="testimonial__stars" aria-label="5 estrelas">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </article>
+
+        <article class="card testimonial">
+          <p class="testimonial__text">
+            “Conseguimos transmitir confiança logo na primeira dobra da página.
+            O cuidado com os detalhes e a experiência mobile fizeram muita diferença.”
+          </p>
+          <div class="testimonial__footer">
+            <div>
+              <h3>Bruno Almeida</h3>
+              <span>Assistência Técnica Pro</span>
+            </div>
+            <div class="testimonial__stars" aria-label="5 estrelas">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </article>
+
+        <article class="card testimonial">
+          <p class="testimonial__text">
+            “O portfólio ficou com outro nível de apresentação. Layout limpo,
+            depoimentos, serviços e contato bem organizados — parece site de grande agência.”
+          </p>
+          <div class="testimonial__footer">
+            <div>
+              <h3>Ana Ribeiro</h3>
+              <span>Consultora de Marketing</span>
+            </div>
+            <div class="testimonial__stars" aria-label="5 estrelas">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projetos / Galeria -->
+    <section class="section section--light" id="projetos">
+      <div class="container section__header section__header--center">
+        <h2>Projetos em Destaque</h2>
+        <p>Algumas interfaces reais desenvolvidas com foco em resultado.</p>
+      </div>
+
+      <div class="container gallery">
+        <!-- Projeto Restaurante -->
+        <article class="gallery__item">
+          <div class="gallery__image gallery__image--placeholder">
+            <span class="gallery__tag">Landing Page</span>
+          </div>
+          <div class="gallery__content">
+            <h3>Restaurante Urbano</h3>
+            <p>
+              Experiência gastronômica moderna, com foco em reservas e cardápio visual.
+              Cores quentes, tipografia marcante e destaque para fotos de pratos.
+            </p>
+            <a href="https://brunodada.github.io/restaurante/" target="_blank" class="gallery__link">
+              Ver projeto <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Projeto Petshop -->
+        <article class="gallery__item">
+          <div class="gallery__image gallery__image--placeholder">
+            <span class="gallery__tag">Site Institucional</span>
+          </div>
+          <div class="gallery__content">
+            <h3>Petshop Amor Animal</h3>
+            <p>
+              Site acolhedor para serviços pet, com foco em confiança e proximidade.
+              Estrutura clara para serviços, depoimentos e agendamentos.
+            </p>
+            <a href="https://brunodada.github.io/petshop/" target="_blank" class="gallery__link">
+              Ver projeto <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Projeto Assistência Técnica -->
+        <article class="gallery__item">
+          <div class="gallery__image gallery__image--placeholder">
+            <span class="gallery__tag">Landing para Serviços</span>
+          </div>
+          <div class="gallery__content">
+            <h3>Assistência Técnica Pro</h3>
+            <p>
+              Página focada em gerar leads para manutenção de eletrônicos,
+              destacando confiabilidade, atendimento rápido e canais de contato direto.
+            </p>
+            <a href="https://assistenciapro.vercel.app/" target="_blank" class="gallery__link">
+              Ver projeto <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Imagens extras mockadas -->
+        <article class="gallery__item gallery__item--minimal">
+          <div class="gallery__image gallery__image--gradient"></div>
+          <div class="gallery__content">
+            <h3>Dashboard Minimalista</h3>
+            <p>
+              Conceito de painel administrativo com visual clean, estatísticas em destaque
+              e layout modular escalável.
+            </p>
+          </div>
+        </article>
+
+        <article class="gallery__item gallery__item--minimal">
+          <div class="gallery__image gallery__image--dark"></div>
+          <div class="gallery__content">
+            <h3>Landing SaaS</h3>
+            <p>
+              Hero section impactante com contraste forte, cards de benefícios e call-to-action
+              centralizado para demo.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Chamada para ação -->
+    <section class="section cta-section">
+      <div class="container cta">
+        <div class="cta__text">
+          <h2>Pronto para elevar seu próximo projeto?</h2>
+          <p>
+            Em poucos dias você pode ter uma landing page profissional pronta para
+            divulgar seu trabalho, serviço ou negócio com credibilidade máxima.
+          </p>
+        </div>
+        <div class="cta__actions">
+          <a href="#contato" class="btn btn--light">Quero um orçamento</a>
+          <a href="https://wa.me/5581999999999?text=Olá,%20gostaria%20de%20conversar%20sobre%20um%20novo%20site."
+             target="_blank"
+             class="btn btn--outline btn--outline-light">
+            <i class="fab fa-whatsapp"></i>
+            Falar agora
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section section--light" id="contato">
+      <div class="container section__header section__header--center">
+        <h2>Fale sobre o seu projeto</h2>
+        <p>Envie algumas informações e retornaremos com uma proposta personalizada.</p>
+      </div>
+
+      <div class="container contact">
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" required />
+            <span class="form-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail profissional</label>
+            <input type="email" id="email" name="email" placeholder="voce@empresa.com" required />
+            <span class="form-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="tipo">Tipo de projeto</label>
+            <select id="tipo" name="tipo" required>
+              <option value="">Selecione uma opção</option>
+              <option value="landing">Landing page</option>
+              <option value="institucional">Site institucional</option>
+              <option value="portfolio">Portfólio profissional</option>
+              <option value="outro">Outro</option>
+            </select>
+            <span class="form-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Conte um pouco sobre o projeto</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Objetivo, público, prazo, referências..." required></textarea>
+            <span class="form-error" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">
+            Enviar mensagem
+          </button>
+
+          <p class="contact__hint">
+            ou, se preferir, fale diretamente no
+            <a href="https://wa.me/5581999999999?text=Olá,%20vim%20do%20seu%20site%20e%20gostaria%20de%20um%20orçamento."
+               target="_blank">
+              WhatsApp
+            </a>.
+          </p>
+
+          <p class="form-success" aria-live="polite"></p>
+        </form>
+
+        <div class="contact__info">
+          <h3>Informações de contato</h3>
+          <ul>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:contato@studioelevare.com">contato@studioelevare.com</a>
+            </li>
+            <li>
+              <i class="fab fa-whatsapp"></i>
+              <a href="https://wa.me/5581999999999" target="_blank">(81) 9 9999-9999</a>
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Atendimento remoto para todo o Brasil</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localização -->
+    <section class="section" id="localizacao">
+      <div class="container section__header section__header--center">
+        <h2>Localização</h2>
+        <p>Atendimento online, com base de operação no Recife (PE).</p>
+      </div>
+
+      <div class="container map-container">
+        <div class="map-container__frame" aria-label="Mapa do Google Maps com localização em Recife">
+          <!-- Placeholder de mapa do Google Maps (pode trocar pela sua localidade exata) -->
+          <iframe
+            title="Mapa Studio Elevare"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7962.551348763176!2d-34.903283!3d-8.053889!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab18a267c8f31f%3A0x4b45e5d4a6c5d!2sRecife%20-%20PE!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+            width="600"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <span class="logo__mark logo__mark--small"></span>
+        <span class="logo__text">
+          <strong>Studio</strong> Elevare
+        </span>
+        <p>Sites profissionais, claros e focados em resultado.</p>
+      </div>
+
+      <div class="footer__links">
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="mailto:contato@studioelevare.com">contato@studioelevare.com</a></li>
+          <li><a href="https://wa.me/5581999999999" target="_blank">WhatsApp profissional</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__social">
+        <h3>Redes</h3>
+        <div class="footer__icons">
+          <a href="#" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="#" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> Studio Elevare. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
